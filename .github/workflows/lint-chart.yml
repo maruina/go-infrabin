@@ -51,4 +51,4 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Run helm-docs
-        uses: docker://jnorwood/helm-docs:v1.14.2
+        uses: docker://jnorwood/helm-docs:v1.15.0
